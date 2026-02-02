@@ -1,0 +1,153 @@
+{
+  "HomePage": {
+    "title": "Dr. Sarah John",
+    "subtitle": "Dermatology & Aesthetic Medicine",
+    "description": "Experience world-class dermatological care and aesthetic treatments designed to enhance your natural beauty and restore confidence.",
+    "cta": "Book Appointment",
+    "learnMore": "View Services"
+  },
+  "Navigation": {
+    "home": "Home",
+    "services": "Services",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "about": "About"
+  },
+  "Footer": {
+    "rights": "All rights reserved",
+    "followUs": "Follow Us",
+    "contactInfo": "Contact Info"
+  },
+  "Services": {
+    "title": "Our Expertise",
+    "subtitle": "Comprehensive dermatological and aesthetic solutions tailored to your needs.",
+    "learnMore": "Learn More",
+    "items": {
+      "dermatology": {
+        "title": "Clinical Dermatology",
+        "description": "Expert diagnosis and treatment for acne, eczema, psoriasis, and other skin conditions using evidence-based medicine."
+      },
+      "aesthetics": {
+        "title": "Aesthetic Medicine",
+        "description": "Premium non-surgical procedures including fillers, botox, and thread lifts to rejuvenate your natural beauty."
+      },
+      "laser": {
+        "title": "Laser Technology",
+        "description": "State-of-the-art laser treatments for hair removal, scar reduction, and skin resurfacing with minimal downtime."
+      }
+    }
+  },
+  "GalleryPreview": {
+    "title": "Real Results",
+    "subtitle": "See the transformative power of our treatments through before and after results.",
+    "viewAll": "View Full Gallery"
+  },
+  "ContactCTA": {
+    "title": "Ready to reveal your best self?",
+    "subtitle": "Schedule your consultation today and take the first step towards radiant skin.",
+    "button": "Book Consultation"
+  },
+  "AboutSection": {
+    "title": "Passionate About Skin Health & Beauty",
+    "description": "Dr. Sarah Johnson is a board-certified dermatologist with over a decade of experience in clinical and aesthetic dermatology. Her approach combines medical precision with an artistic eye to deliver results that are both safe and spectacular.",
+    "yearsExperience": "Years of Clinical Excellence",
+    "highlight1": "Board Certified Specialist",
+    "highlight2": "Modern Aesthetic Techniques",
+    "highlight3": "Personalized Care Plans",
+    "highlight4": "State-of-the-art Technology",
+    "readMore": "Learn More About Dr. Sarah"
+  },
+  "Testimonials": {
+    "title": "What Our Patients Say",
+    "subtitle": "Trusted by thousands for clinical excellence and compassionate care.",
+    "items": {
+      "review1": {
+        "text": "Dr. Sarah is simply the best. She listened to my concerns and created a plan that cleared my skin in less than 3 months.",
+        "author": "Emily R.",
+        "service": "Acne Treatment"
+      },
+      "review2": {
+        "text": "The aesthetic results are so natural. I feel refreshed and more confident without looking 'done'. Highly recommend!",
+        "author": "Michael S.",
+        "service": "Botox & Fillers"
+      },
+      "review3": {
+        "text": "Modern clinic, professional staff, and Dr. Sarah is very knowledgeable. The best dermatology experience I've had.",
+        "author": "Sophia L.",
+        "service": "Laser Rejuvenation"
+      }
+    }
+  },
+  "ServicesPage": {
+    "title": "Comprehensive Care",
+    "description": "Offering a full spectrum of clinical, aesthetic, and laser treatments with a focus on evidence-based medicine and patient safety.",
+    "categories": {
+      "dermatology": {
+        "title": "Clinical Dermatology",
+        "description": "Expert management of common and complex skin, hair, and nail conditions for patients of all ages."
+      },
+      "aesthetics": {
+        "title": "Aesthetic Procedures",
+        "description": "Enhance your natural features with minimally invasive treatments delivered with medical precision."
+      },
+      "laser": {
+        "title": "Laser & Advanced Tech",
+        "description": "Utilizing state-of-the-art laser systems for targeted treatments with superior comfort and results."
+      }
+    },
+    "items": {
+      "acne": "Acne & Scarring",
+      "eczema": "Eczema & Dermatitis",
+      "psoriasis": "Psoriasis",
+      "hairLoss": "Hair Loss & Scalp",
+      "botox": "Anti-wrinkle Injections",
+      "fillers": "Dermal Fillers",
+      "peels": "Chemical Peels",
+      "rejuvenation": "Skin Rejuvenation",
+      "hairRemoval": "Laser Hair Removal",
+      "scars": "Scar Revision",
+      "pigmentation": "Pigmentation & Melasma",
+      "tightening": "Skin Tightening"
+    }
+  },
+  "GalleryPage": {
+    "title": "Smile & Confidence",
+    "description": "Explore the real-life transformations of our patients. Transparency and clinical accuracy are our priorities.",
+    "filters": {
+      "all": "All Treatments",
+      "acne": "Acne & Medical",
+      "aesthetic": "Cosmetic & Injectables",
+      "laser": "Laser & Advanced"
+    }
+  },
+  "AboutPage": {
+    "title": "Dr. Sarah John",
+    "subtitle": "Dermatology Specialist",
+    "bio1": "Dr. Sarah Johnson is a leading expert in medical and cosmetic dermatology. With advanced training from prestigious institutions, she brings a wealth of knowledge to every patient interaction.",
+    "bio2": "She believes in a holistic approach to skin health, combining the latest medical breakthroughs with a compassionate touch to help patients achieve their aesthetic goals.",
+    "educationTitle": "Education & Degrees",
+    "edu1": "MD in Dermatology - Harvard Medical School",
+    "edu2": "Fellow of the American Academy of Dermatology",
+    "experienceTitle": "Key Experience",
+    "exp1": "15+ Years Clinical Practice",
+    "exp2": "Published Researcher in Laser Tech"
+  },
+  "ContactPage": {
+    "title": "Get in Touch",
+    "description": "We're here to help you on your journey to healthy, beautiful skin. Reach out to book your appointment.",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "addressTitle": "Clinic Location",
+    "hoursTitle": "Opening Hours",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": "Treatments of Interest",
+      "message": "Your Message",
+      "opt1": "Clinical Dermatology",
+      "opt2": "Aesthetic Procedures",
+      "opt3": "Laser Treatments",
+      "submit": "Send Message"
+    }
+  }
+}
