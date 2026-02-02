@@ -56,7 +56,7 @@ export default function Hero() {
                     >
                         <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-slate-200 dark:bg-slate-800 relative shadow-2xl border-8 border-white dark:border-zinc-800">
                             <Image
-                                src="/assets/Doctor_Image.jpg"
+                                src="/assets/Doctor_Image.avif"
                                 alt="Dr. Sarah John"
                                 fill
                                 className="object-cover"
